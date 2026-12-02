@@ -1,0 +1,52 @@
+{
+  "topic": "What is JavaScript?",
+  "summary": "JavaScript (JS) is a programming language and one of the core technologies of the Web, alongside HTML and CSS. It was created by Brendan Eich in 1995 and is maintained by Ecma International's TC39 technical committee, with related Web APIs handled by the W3C and WHATWG. It runs in the browser to make pages interactive and, via runtimes such as Node.js, on servers to build full applications.",
+  "findings": [
+    {
+      "claim": "JavaScript was created by Brendan Eich in 1995 and is a programming language and core technology of the Web alongside HTML and CSS.",
+      "source_title": "Wikipedia — JavaScript",
+      "source_url": "https://en.wikipedia.org/wiki/JavaScript"
+    },
+    {
+      "claim": "JavaScript is maintained by Ecma International's TC39 technical committee, with related Web APIs handled by the W3C and WHATWG.",
+      "source_title": "Wikipedia — JavaScript",
+      "source_url": "https://en.wikipedia.org/wiki/JavaScript"
+    },
+    {
+      "claim": "JavaScript was the most widely used language on GitHub in 2025.",
+      "source_title": "Wikipedia — JavaScript",
+      "source_url": "https://en.wikipedia.org/wiki/JavaScript"
+    },
+    {
+      "claim": "JavaScript is a lightweight, interpreted (or just-in-time compiled) programming language with first-class functions.",
+      "source_title": "MDN — JavaScript",
+      "source_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+    },
+    {
+      "claim": "JavaScript makes websites interactive and dynamic by changing or updating HTML and CSS on the fly, and can run on servers via tools like Node.js to build entire applications.",
+      "source_title": "GeeksforGeeks — What is JavaScript?",
+      "source_url": "https://www.geeksforgeeks.org/javascript/what-is-javascript/"
+    },
+    {
+      "claim": "JavaScript basics include variable declarations (var, let, const) and primitive data types.",
+      "source_title": "GeeksforGeeks — What is JavaScript?",
+      "source_url": "https://www.geeksforgeeks.org/javascript/what-is-javascript/"
+    },
+    {
+      "claim": "JavaScript is positioned as one of the core web technologies alongside HTML and CSS.",
+      "source_title": "MDN — What is JavaScript?",
+      "source_url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript"
+    },
+    {
+      "claim": "JavaScript is presented as \"the Programming Language for the Web,\" able to update and change both HTML and CSS.",
+      "source_title": "W3Schools — What is JavaScript",
+      "source_url": "https://www.w3schools.com/whatis/whatis_js.asp"
+    }
+  ],
+  "open_questions": [
+    "What is the current version of the ECMAScript specification JavaScript is standardized under?",
+    "Which specific Web APIs are standardized by WHATWG versus W3C?",
+    "What concrete browser and server-side capabilities does MDN's learn guide attribute to JavaScript, since only its framing could be retrieved?",
+    "What additional detail does W3Schools provide beyond the framing that JS updates HTML and CSS, given its page content was largely navigation?"
+  ]
+}

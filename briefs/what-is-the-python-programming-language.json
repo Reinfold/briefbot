@@ -1,0 +1,41 @@
+{
+  "topic": "What is the Python programming language?",
+  "summary": "Python is an easy-to-learn, powerful programming language with efficient high-level data structures, elegant syntax, dynamic typing, and interpreted execution, making it well suited to scripting and rapid application development across most platforms. It is freely available and distributable, and is commonly used for server-side web development among many other tasks. The retrieved sources carried no publication dates, so no dated claims are asserted.",
+  "findings": [
+    {
+      "claim": "The official tutorial describes Python as \"an easy to learn, powerful programming language.\"",
+      "source_title": "Python Tutorial — Python 3 documentation",
+      "source_url": "https://docs.python.org/3/tutorial/index.html"
+    },
+    {
+      "claim": "The official tutorial cites efficient high-level data structures and a simple but effective approach to object-oriented programming.",
+      "source_title": "Python Tutorial — Python 3 documentation",
+      "source_url": "https://docs.python.org/3/tutorial/index.html"
+    },
+    {
+      "claim": "Python's elegant syntax, dynamic typing, and interpreted execution make it ideal for scripting and rapid application development on most platforms.",
+      "source_title": "Python Tutorial — Python 3 documentation",
+      "source_url": "https://docs.python.org/3/tutorial/index.html"
+    },
+    {
+      "claim": "The Python interpreter and its extensive standard library are freely available and distributable.",
+      "source_title": "Python Tutorial — Python 3 documentation",
+      "source_url": "https://docs.python.org/3/tutorial/index.html"
+    },
+    {
+      "claim": "python.org is the official project home and canonical hub for downloads, documentation, and community resources, linking to the Python Software Foundation, Docs, PyPI, and the beginner's guide.",
+      "source_title": "Welcome to Python.org",
+      "source_url": "https://www.python.org/"
+    },
+    {
+      "claim": "W3Schools introduces Python as a popular programming language usable server-side to build web applications, and emphasizes that it is easy to learn.",
+      "source_title": "Python Tutorial — W3Schools",
+      "source_url": "https://www.w3schools.com/python/"
+    }
+  ],
+  "open_questions": [
+    "What is the formal definition of Python, who created it, and which programming paradigms does it support? The encyclopedia (Wikipedia) entry that would carry this information returned an HTTP error on both attempts.",
+    "What are the release dates and version history of the language? No dates were retrievable from the sources read.",
+    "The retrieved text for python.org and W3Schools was largely navigation, so their framing rests on partial content."
+  ]
+}

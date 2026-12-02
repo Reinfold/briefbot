@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+proxy.log
+.openminion/state/
+.openminion/storage/
+ollama-bin/
+ollama-models/
+models/
+.env
